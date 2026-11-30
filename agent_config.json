@@ -1,0 +1,15 @@
+
+{
+  "name": "CodeForge AI",
+  "version": "1.0.0",
+  "runtime": "python",
+  "agent_mode": true,
+  "github_enabled": true,
+  "mcp_enabled": false,
+  "project_directory": "projects",
+  "tools": [
+    "list_project_files",
+    "create_project_file",
+    "read_project_file"
+  ]
+}
